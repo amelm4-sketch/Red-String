@@ -1,0 +1,24 @@
+{
+  "name": "Red String",
+  "short_name": "Red String",
+  "description": "Quick reminders — tie a note, set a time, don't forget.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0d0d",
+  "theme_color": "#0f0d0d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
